@@ -1,3 +1,5 @@
-# triple
+# Skeleton
 
-AI agents for commercial real estate brokerages# skeleton-repo
+Next.js frontend, Python backend.
+
+Deployment: Railway, and Vercel
